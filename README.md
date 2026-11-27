@@ -115,3 +115,16 @@ TradingView 上的**不重绘**突破标记指标，Pine Script v6 编写。只�
 这是**指标不是策略**：不做回测、不管仓位、不设止损，只标记条件，决策在人。
 默认参数偏向流动性好的日内品种。仅为技术形态的概率性描述，历史统计不代表未来
 走势，不构成投资建议；交易有实质性亏损风险。
+
+---
+
+## Licence / 授权
+
+The source is published for evaluation and reference. Commercial use,
+redistribution, or resale requires a licence — please get in touch.
+
+源码公开发布，供评估与参考；商用、再分发或转售需获得授权，请与作者联系。
+
+---
+
+作者：blacksnowsz · Pine Script / TradingView 指标定制与开发
